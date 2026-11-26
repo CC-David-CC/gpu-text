@@ -1,7 +1,9 @@
 :host {
   display: block;
   overflow: auto;
+  color: #e1e8f0;
   color: light-dark(#162436, #e1e8f0);
+  background: #1e252e;
   background: light-dark(#f7f9fc, #1e252e);
   font: 14px/1.45 system-ui, sans-serif;
 }
@@ -10,12 +12,14 @@ label { display: grid; gap: .3rem; }
 button, textarea {
   font: inherit;
   color: inherit;
+  background: #293443;
   background: light-dark(#fff, #293443);
+  border: 1px solid #8193a8;
   border: 1px solid light-dark(#8595a6, #8193a8);
   border-radius: .3rem;
   padding: .4rem .65rem;
 }
 textarea { resize: vertical; min-height: 3rem; }
-:focus-visible { outline: 2px solid light-dark(#155ba0, #a3cdf7); outline-offset: 2px; }
+:focus-visible { outline: 2px solid #a3cdf7; outline-color: light-dark(#155ba0, #a3cdf7); outline-offset: 2px; }
 h2 { font-size: 1.15rem; margin-bottom: .6rem; }
 [data-answer] { white-space: pre-wrap; overflow-wrap: anywhere; }
